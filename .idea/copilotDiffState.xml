@@ -11,6 +11,14 @@
             </PendingDiffInfo>
           </value>
         </entry>
+        <entry key="$PROJECT_DIR$/.gitignore">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="$PROJECT_DIR$/.gitignore" />
+              <option name="updatedContent" value="# Java&#10;/target/&#10;*.class&#10;*.jar&#10;*.war&#10;*.ear&#10;&#10;# IDE&#10;.idea/&#10;*.iml&#10;*.ipr&#10;*.iws&#10;.vscode/&#10;&#10;# OS&#10;.DS_Store&#10;Thumbs.db&#10;&#10;# Logs&#10;*.log&#10;&#10;# Environment&#10;.env&#10;&#10;# Database&#10;*.h2.db&#10;*.mv.db&#10;&#10;# Misc&#10;*.swp&#10;&#10;# Maven&#10;.mvn/&#10;&#10;# Testcontainers&#10;/testcontainers/&#10;" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
         <entry key="$PROJECT_DIR$/Dockerfile">
           <value>
             <PendingDiffInfo>
