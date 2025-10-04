@@ -1,0 +1,7 @@
+openapi: 3.0.3
+info:
+  title: Quick Health Hub API
+  version: 1.0.0
+  description: API contract for Quick Health Hub backend (auth, users, appointments, prescriptions, contact)
+# ...rest of your OpenAPI spec as provided above...
+
