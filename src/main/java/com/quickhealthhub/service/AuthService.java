@@ -33,3 +33,4 @@ public class AuthService {
         return passwordEncoder.encode(rawPassword);
     }
 }
+

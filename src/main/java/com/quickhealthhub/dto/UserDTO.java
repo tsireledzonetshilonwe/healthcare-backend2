@@ -9,8 +9,8 @@ public class UserDTO {
     private String fullName;
     private String phone;
     private List<String> roles;
+    private String avatar; // data URL or path/URL
 
-    // Getters and setters
     public UUID getId() { return id; }
     public void setId(UUID id) { this.id = id; }
     public String getEmail() { return email; }
@@ -21,5 +21,6 @@ public class UserDTO {
     public void setPhone(String phone) { this.phone = phone; }
     public List<String> getRoles() { return roles; }
     public void setRoles(List<String> roles) { this.roles = roles; }
+    public String getAvatar() { return avatar; }
+    public void setAvatar(String avatar) { this.avatar = avatar; }
 }
-

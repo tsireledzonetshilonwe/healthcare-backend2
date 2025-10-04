@@ -6,4 +6,3 @@ import java.util.UUID;
 
 public interface ContactRepository extends JpaRepository<ContactMessage, UUID> {
 }
-

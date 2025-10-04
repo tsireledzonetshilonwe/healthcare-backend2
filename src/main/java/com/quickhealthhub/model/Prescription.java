@@ -26,5 +26,18 @@ public class Prescription {
     private Date expiresAt;
 
     // Getters and setters
+    public UUID getId() { return id; }
+    public void setId(UUID id) { this.id = id; }
+    public UUID getUserId() { return userId; }
+    public void setUserId(UUID userId) { this.userId = userId; }
+    public String getMedication() { return medication; }
+    public void setMedication(String medication) { this.medication = medication; }
+    public String getDosage() { return dosage; }
+    public void setDosage(String dosage) { this.dosage = dosage; }
+    public String getInstructions() { return instructions; }
+    public void setInstructions(String instructions) { this.instructions = instructions; }
+    public Date getIssuedAt() { return issuedAt; }
+    public void setIssuedAt(Date issuedAt) { this.issuedAt = issuedAt; }
+    public Date getExpiresAt() { return expiresAt; }
+    public void setExpiresAt(Date expiresAt) { this.expiresAt = expiresAt; }
 }
-

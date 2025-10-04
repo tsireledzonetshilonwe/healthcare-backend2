@@ -7,7 +7,6 @@ import com.quickhealthhub.dto.UserDTO;
 import com.quickhealthhub.model.User;
 import com.quickhealthhub.service.AuthService;
 import com.quickhealthhub.service.UserService;
-import com.quickhealthhub.config.JwtService;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -20,8 +19,6 @@ public class AuthController {
     private AuthService authService;
     @Autowired
     private UserService userService;
-    @Autowired
-    private JwtService jwtService;
 
     @PostMapping("/signup")
     public ResponseEntity<UserDTO> signup(@Valid @RequestBody SignupRequest request) {
@@ -45,9 +42,8 @@ public class AuthController {
     public ResponseEntity<AuthResponse> login(@Valid @RequestBody AuthRequest request) {
         return authService.authenticate(request.getEmail(), request.getPassword())
             .map(user -> {
-                String token = jwtService.generateToken(user.getId(), java.util.List.of("USER"));
                 AuthResponse resp = new AuthResponse();
-                resp.setAccessToken(token);
+                resp.setAccessToken("dummy-token"); // No JWT, so return a dummy token or null
                 resp.setExpiresIn(3600);
                 return ResponseEntity.ok(resp);
             })
